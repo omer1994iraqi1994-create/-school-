@@ -1,0 +1,6 @@
+{
+  "name": "المدرسة الذكية",
+  "description": "تطبيق المدرسة الذكية لإدارة المدارس والطلاب والدرجات والحضور والامتحانات والواجبات بصلاحيات متعددة ودعم كامل للغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
