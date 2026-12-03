@@ -27,7 +27,7 @@ jobs:
       - name: Install Android packages
         run: |
           sdkmanager --licenses
-          sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+          sdkmanager --install "platform-" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Build APK
         run: |
